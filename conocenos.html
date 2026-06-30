@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dolce Luchie | Conócenos</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Lora:wght@400;600;700&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'cafe-latte': '#6D4C41',
+                        'beige-suave': '#F5F5DC',
+                        'rosa-pastel': '#F8BBD0',
+                        'verde-menta': '#C8E6C9',
+                        'durazno-suave': '#FFDAB9',
+                        'crema': '#FFF8F0',
+                        'cafe-oscuro': '#3E1A17',
+                    },
+                    fontFamily: {
+                        vibes: ['"Great Vibes"', 'cursive'],
+                        lora: ['Lora', 'Georgia', 'serif'],
+                        montserrat: ['Montserrat', 'Arial', 'sans-serif'],
+                    },
+                    boxShadow: {
+                        soft: '0 14px 30px rgba(109, 76, 65, 0.16)',
+                        card: '0 8px 22px rgba(109, 76, 65, 0.1)',
+                    },
+                }
+            }
+        }
+    </script>
+    <style>
+        html { scroll-behavior: smooth; }
+        .nav-hidden { transform: translateY(-105%); }
+    </style>
+</head>
+<body class="bg-crema text-cafe-latte font-montserrat leading-relaxed">
+    <!-- Encabezado principal del sitio -->
+    <header class="site-header sticky top-0 z-10 bg-crema/95 border-b border-cafe-latte/20 flex flex-wrap items-center justify-between gap-4 px-4 py-4 md:px-16 transition-transform duration-300 ease-out">
+        <a class="logo inline-flex flex-col leading-none text-cafe-oscuro min-w-[170px]" href="index.html" aria-label="Ir al inicio">
+            <span class="font-vibes text-[clamp(2rem,4vw,3.1rem)]">Dolce Luchie</span>
+            <small class="font-lora text-[0.82rem] mt-1">La magia del sabor de hogar</small>
+        </a>
+        <nav class="main-nav flex flex-wrap items-center justify-center gap-x-5 gap-y-2" aria-label="Menu principal">
+            <a href="index.html" class="border-b-2 border-transparent hover:border-rosa-pastel hover:text-cafe-oscuro text-[0.95rem] font-semibold py-1">Inicio</a>
+            <a href="promociones.html" class="border-b-2 border-transparent hover:border-rosa-pastel hover:text-cafe-oscuro text-[0.95rem] font-semibold py-1">Promociones</a>
+            <a href="catalogo.html" class="border-b-2 border-transparent hover:border-rosa-pastel hover:text-cafe-oscuro text-[0.95rem] font-semibold py-1">Catálogo</a>
+            <a href="testimonios.html" class="border-b-2 border-transparent hover:border-rosa-pastel hover:text-cafe-oscuro text-[0.95rem] font-semibold py-1">Testimonios</a>
+            <a href="conocenos.html" class="border-b-2 border-rosa-pastel text-cafe-oscuro text-[0.95rem] font-semibold py-1">Conócenos</a>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Presentacion de Dolce Luchie antes de las biografias -->
+        <section class="brand-intro max-w-none mx-auto bg-gradient-to-br from-beige-suave to-durazno-suave/30 border-b border-cafe-latte/20 px-4 py-12 md:px-24 md:py-16 text-center">
+            <p class="eyebrow text-[#8A6E64] font-lora text-[0.95rem] font-bold tracking-[0.12em] uppercase mb-2">Nuestra esencia</p>
+            <h1 class="font-vibes font-normal leading-[1.05] text-cafe-oscuro text-[clamp(3.5rem,8vw,6.4rem)] mb-2">Dolce Luchie</h1>
+            <p class="subtitle font-lora text-cafe-latte text-[clamp(1.15rem,2.5vw,1.75rem)] my-4">La magia del sabor de hogar</p>
+            <p class="text-cafe-latte text-base mx-auto max-w-[760px]">Dolce Luchie es una propuesta de postres caseros creada para compartir momentos dulces, cercanos y memorables. Cada detalle combina sabor, calidez y una estetica delicada, con la intencion de convertir un antojo sencillo en una experiencia especial.</p>
+        </section>
+
+        <section class="developers-heading max-w-[920px] mx-auto px-4 pt-12 md:px-24 md:pt-16 pb-6 md:pb-12 text-center" aria-labelledby="developers-title">
+            <p class="eyebrow text-[#8A6E64] font-lora text-[0.95rem] font-bold tracking-[0.12em] uppercase mb-2">El equipo detras del proyecto</p>
+            <h2 id="developers-title" class="font-lora text-cafe-oscuro text-[clamp(2.2rem,5vw,3.6rem)] leading-[1.15] mb-3">Desarrolladores</h2>
+            <p class="text-cafe-latte text-base mx-auto max-w-[760px]">Conoce a las personas que dieron forma a esta experiencia digital, uniendo tecnologia, diseno y sensibilidad por los detalles.</p>
+        </section>
+
+        <!-- Biografias de los desarrolladores -->
+        <section class="about-section grid grid-cols-1 md:grid-cols-[minmax(0,1fr)_minmax(280px,480px)] items-center gap-8 max-w-[1320px] mx-auto px-4 py-10 md:px-24 md:py-12 text-center md:text-left">
+            <div class="about-copy max-w-[720px]">
+                <p class="eyebrow text-[#8A6E64] font-lora text-[0.95rem] font-bold tracking-[0.12em] uppercase mb-2">Javier Ernesto Canesa Aguilar</p>
+                <h2 class="font-lora text-cafe-oscuro text-[clamp(1.8rem,3vw,2.6rem)] font-bold leading-[1.2] mb-4">Desarrollador JR</h2>
+                <p class="text-cafe-latte mb-4">Estudiante de 4to año de Ingeniería en Sistemas Informaticos con pasión por la programación y el diseño web. Con aspiraciones de salir adelante en el mundo de la tecnología, asi mismo amante a la aventura en la naturaleza.</p>
+            </div>
+            <img class="aspect-[4/3] object-cover w-full border-[10px] border-beige-suave rounded-lg shadow-soft" src="img/Canesa.jpg" alt="Foto de Javier Canesa, desarrollador web y amante de la naturaleza">
+        </section>
+
+        <section class="about-section image-left grid grid-cols-1 md:grid-cols-[minmax(280px,480px)_minmax(0,1fr)] items-center gap-8 max-w-[1320px] mx-auto px-4 py-10 md:px-24 md:py-12 text-center md:text-left">
+            <img class="aspect-[4/3] object-cover w-full border-[10px] border-beige-suave rounded-lg shadow-soft md:order-1" src="img/Luciana.png" alt="Foto de Luciana Urrutia, desarrolladora web.">
+            <div class="about-copy max-w-[720px] md:order-2">
+                <p class="eyebrow text-[#8A6E64] font-lora text-[0.95rem] font-bold tracking-[0.12em] uppercase mb-2">Luciana Carolina Urrutia Escobar</p>
+                <h2 class="font-lora text-cafe-oscuro text-[clamp(1.8rem,3vw,2.6rem)] font-bold leading-[1.2] mb-4">Desarrolladora JR</h2>
+                <p class="text-cafe-latte mb-4">Estudiante de tercer año de Ingeniería en Sistemas Informáticos, apasionada por el diseño visual y la organización de datos. Combina su interés por la tecnología con su creatividad en la repostería casera. Con visión de crecimiento y gusto por los detalles, busca unir lo técnico y lo artístico en cada proyecto.</p>
+            </div>
+        </section>
+
+        <section class="about-section grid grid-cols-1 md:grid-cols-[minmax(0,1fr)_minmax(280px,480px)] items-center gap-8 max-w-[1320px] mx-auto px-4 py-10 md:px-24 md:py-12 text-center md:text-left">
+            <div class="about-copy max-w-[720px]">
+                <p class="eyebrow text-[#8A6E64] font-lora text-[0.95rem] font-bold tracking-[0.12em] uppercase mb-2">Ricardo Abraham Morán Martínez</p>
+                <h2 class="font-lora text-cafe-oscuro text-[clamp(1.8rem,3vw,2.6rem)] font-bold leading-[1.2] mb-4">Desarrollador JR</h2>
+                <p class="text-cafe-latte mb-4">Estudiante de 3er año de Ingenieria en Sistemas Informáticos, aficionado por la creación de redes, con un gran interés en el area de soporte de TI, con el proposito de siempre brindar soluciones a los demás,</p>
+            </div>
+            <img class="aspect-[4/3] object-cover w-full border-[10px] border-beige-suave rounded-lg shadow-soft" src="img/Richi.png" alt="Foto de Ricardo Morán, futuro diseñadora de redes.">
+        </section>
+
+        <section class="about-section image-left grid grid-cols-1 md:grid-cols-[minmax(280px,480px)_minmax(0,1fr)] items-center gap-8 max-w-[1320px] mx-auto px-4 py-10 md:px-24 md:py-12 text-center md:text-left">
+            <img class="aspect-[4/3] object-cover w-full border-[10px] border-beige-suave rounded-lg shadow-soft md:order-1" src="img/Abrego.png" alt="Foto de Abrego, desarrollador web.">
+            <div class="about-copy max-w-[720px] md:order-2">
+                <p class="eyebrow text-[#8A6E64] font-lora text-[0.95rem] font-bold tracking-[0.12em] uppercase mb-2">Nombre</p>
+                <h2 class="font-lora text-cafe-oscuro text-[clamp(1.8rem,3vw,2.6rem)] font-bold leading-[1.2] mb-4">Desarrollador JR</h2>
+                <p class="text-cafe-latte mb-4">Descubrí en la repostería una forma de catarsis, un espacio donde podía transformar emociones en algo dulce y significativo. Con el tiempo, esa pasión se convirtió en una idea: crear postres no solo para disfrutar, sino también para compartir pequeños momentos de felicidad. Así nació la iniciativa de "Dolce Luchie", pensando en que, a veces, un detalle tan simple como un postre puede ser ese rayo de sol en un día nublado. Porque incluso en medio de momentos difíciles, un pequeño sabor dulce puede arrancar una sonrisa y cambiar, aunque sea un poco, el rumbo del día.</p>
+            </div>
+        </section>
+    </main>
+
+    <!-- Pie de pagina con marca, enlaces, redes sociales y metodos de pago -->
+    <footer class="site-footer grid grid-cols-1 md:grid-cols-[1fr_auto_1fr] items-center gap-6 bg-durazno-suave border-t border-cafe-latte/20 text-cafe-oscuro px-4 py-6 md:px-16 text-center md:text-left">
+        <div class="footer-brand justify-self-center md:justify-self-start">
+            <a class="footer-logo inline-block font-vibes text-[clamp(2rem,4vw,3rem)] leading-none" href="index.html">Dolce Luchie</a>
+            <p class="font-lora text-[0.95rem] mt-1">La magia del sabor de hogar</p>
+            <div class="social-links flex items-center gap-3 mt-3 justify-center md:justify-start" aria-label="Redes sociales">
+                <a class="inline-flex items-center justify-center w-5 h-5 rounded-full bg-cafe-latte text-durazno-suave text-[0.7rem] font-bold" href="#" aria-label="Facebook">f</a>
+                <a class="inline-flex items-center justify-center w-5 h-5 rounded-full bg-cafe-latte text-durazno-suave text-[0.7rem] font-bold" href="#" aria-label="Instagram">◎</a>
+            </div>
+        </div>
+
+        <nav class="footer-nav grid gap-1.5 min-w-[180px] justify-self-center" aria-label="Menu del pie de pagina">
+            <a class="text-[0.9rem] font-semibold hover:text-cafe-latte hover:underline" href="conocenos.html">Conócenos</a>
+            <a class="text-[0.9rem] font-semibold hover:text-cafe-latte hover:underline" href="promociones.html">Promociones</a>
+            <a class="text-[0.9rem] font-semibold hover:text-cafe-latte hover:underline" href="catalogo.html">Catálogo</a>
+            <a class="text-[0.9rem] font-semibold hover:text-cafe-latte hover:underline" href="testimonios.html">Testimonios</a>
+        </nav>
+
+        <div class="footer-payments justify-self-center md:justify-self-end text-left">
+            <div class="payment-icons flex items-center gap-3 mb-4 justify-center md:justify-start font-extrabold text-[0.9rem]">
+                <span class="text-[#0057B8]">VISA</span>
+                <span class="text-[#EB001B] text-2xl">●</span>
+                <span class="text-[#F79E1B] text-xl">●</span>
+                <span class="text-[#F79E1B] text-xl">₿</span>
+            </div>
+            <small class="block text-[0.72rem]">Todos los derechos reservados ©</small>
+        </div>
+    </footer>
+    <script src="js/index.js"></script>
+</body>
+</html>

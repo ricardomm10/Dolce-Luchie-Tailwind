@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dolce Luchie | Inicio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Lora:wght@400;600;700&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'cafe-latte': '#6D4C41',
+                        'beige-suave': '#F5F5DC',
+                        'rosa-pastel': '#F8BBD0',
+                        'verde-menta': '#C8E6C9',
+                        'durazno-suave': '#FFDAB9',
+                        'crema': '#FFF8F0',
+                        'cafe-oscuro': '#3E1A17',
+                    },
+                    fontFamily: {
+                        vibes: ['"Great Vibes"', 'cursive'],
+                        lora: ['Lora', 'Georgia', 'serif'],
+                        montserrat: ['Montserrat', 'Arial', 'sans-serif'],
+                    },
+                    boxShadow: {
+                        soft: '0 14px 30px rgba(109, 76, 65, 0.16)',
+                        card: '0 8px 22px rgba(109, 76, 65, 0.1)',
+                    },
+                }
+            }
+        }
+    </script>
+    <style>
+        html { scroll-behavior: smooth; }
+        @keyframes dessertFade { 0%, 30% { opacity: 1; } 38%, 100% { opacity: 0; } }
+        .carousel-img { animation: dessertFade 15s infinite; }
+        .carousel-img:nth-child(2) { animation-delay: 5s; }
+        .carousel-img:nth-child(3) { animation-delay: 10s; }
+        .nav-hidden { transform: translateY(-105%); }
+    </style>
+</head>
+<body class="bg-crema text-cafe-latte font-montserrat leading-relaxed">
+    <!-- Encabezado principal con logo y navegacion -->
+    <header class="site-header sticky top-0 z-10 bg-crema/95 border-b border-cafe-latte/20 flex flex-wrap items-center justify-between gap-4 px-4 py-4 md:px-16 transition-transform duration-300 ease-out">
+        <a class="logo inline-flex flex-col leading-none text-cafe-oscuro min-w-[170px]" href="index.html" aria-label="Ir al inicio">
+            <span class="font-vibes text-[clamp(2rem,4vw,3.1rem)]">Dolce Luchie</span>
+            <small class="font-lora text-[0.82rem] mt-1">La magia del sabor de hogar</small>
+        </a>
+
+        <nav class="main-nav flex flex-wrap items-center justify-center gap-x-5 gap-y-2" aria-label="Menu principal">
+            <a href="index.html" class="border-b-2 border-rosa-pastel text-cafe-oscuro text-[0.95rem] font-semibold py-1">Inicio</a>
+            <a href="promociones.html" class="border-b-2 border-transparent hover:border-rosa-pastel hover:text-cafe-oscuro text-[0.95rem] font-semibold py-1">Promociones</a>
+            <a href="catalogo.html" class="border-b-2 border-transparent hover:border-rosa-pastel hover:text-cafe-oscuro text-[0.95rem] font-semibold py-1">Catálogo</a>
+            <a href="testimonios.html" class="border-b-2 border-transparent hover:border-rosa-pastel hover:text-cafe-oscuro text-[0.95rem] font-semibold py-1">Testimonios</a>
+            <a href="conocenos.html" class="border-b-2 border-transparent hover:border-rosa-pastel hover:text-cafe-oscuro text-[0.95rem] font-semibold py-1">Conócenos</a>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Seccion hero con carrusel visual de postres y mensaje principal -->
+        <section class="hero grid grid-cols-1 md:grid-cols-[minmax(0,1fr)_minmax(280px,520px)] items-center gap-8 bg-gradient-to-r from-crema/95 to-durazno-suave/30 min-h-[620px] overflow-hidden px-4 py-10 md:px-24 md:py-24 text-center md:text-left" id="inicio">
+            <div class="hero-copy max-w-[720px] mx-auto md:mx-0">
+                <p class="eyebrow text-[#8A6E64] font-lora text-[0.95rem] font-bold tracking-[0.12em] uppercase mb-2">Postres caseros con mucho amor</p>
+                <h1 class="font-vibes font-normal leading-[1.05] text-cafe-latte text-[clamp(3.5rem,8vw,6.4rem)]">Dulzura Hecha en Casa</h1>
+                <p class="subtitle font-lora text-cafe-latte text-[clamp(1.15rem,2.5vw,1.75rem)] my-4">Un bocado de nostalgia en cada postre</p>
+                <div class="hero-buttons flex flex-wrap gap-4 justify-center md:justify-start">
+                    <a class="btn inline-flex justify-center items-center min-h-[46px] px-6 py-3 rounded-lg font-bold bg-[#FFAAAA] text-white transition hover:shadow-soft hover:-translate-y-0.5" href="catalogo.html">Ver Postres</a>
+                    <a class="btn inline-flex justify-center items-center min-h-[46px] px-6 py-3 rounded-lg font-bold bg-verde-menta/[0.24] border border-[#8CA982] text-[#6C8A63] transition hover:shadow-soft hover:-translate-y-0.5" href="conocenos.html">Sobre conocenos</a>
+                </div>
+            </div>
+
+            <!-- Carrusel animado de imagenes de ejemplo -->
+            <div class="carousel relative aspect-square rounded-full border-[10px] border-white/70 shadow-soft overflow-hidden mx-auto max-w-[420px] w-full" aria-label="Carrusel de postres">
+                <img class="carousel-img absolute inset-0 w-full h-full object-cover opacity-0" src="img/tres-leches.jpg" alt="Postre de tres leches">
+                <img class="carousel-img absolute inset-0 w-full h-full object-cover opacity-0" src="img/cheesecake-mango.webp" alt="Cheesecake de mango">
+                <img class="carousel-img absolute inset-0 w-full h-full object-cover opacity-0" src="https://images.unsplash.com/photo-1533134242443-d4fd215305ad?auto=format&fit=crop&w=900&q=80" alt="Cheesecake con frutas">
+            </div>
+        </section>
+
+        <!-- Seccion de beneficios principales de la tienda -->
+        <section class="features grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-4 bg-beige-suave border-y border-cafe-latte/20 px-4 py-8 md:px-24 text-center" aria-label="Beneficios de Dolce Luchie">
+            <article class="feature-item p-5 border-b md:border-b-0 md:border-r border-cafe-latte/20 last:border-0">
+                <span class="feature-icon block text-cafe-latte text-4xl mb-2" aria-hidden="true">♡</span>
+                <h2 class="font-lora text-cafe-latte text-[1.35rem] mb-2">Ingredientes Frescos</h2>
+                <p>Seleccionamos productos de calidad para lograr sabores suaves, naturales y memorables.</p>
+            </article>
+
+            <article class="feature-item p-5 border-b md:border-b-0 md:border-r border-cafe-latte/20 last:border-0">
+                <span class="feature-icon block text-cafe-latte text-4xl mb-2" aria-hidden="true">✦</span>
+                <h2 class="font-lora text-cafe-latte text-[1.35rem] mb-2">Recetas Caseras</h2>
+                <p>Cada preparación nace de recetas hechas con dedicación, paciencia y mucho cariño.</p>
+            </article>
+
+            <article class="feature-item p-5 last:border-0">
+                <span class="feature-icon block text-cafe-latte text-4xl mb-2" aria-hidden="true">▻</span>
+                <h2 class="font-lora text-cafe-latte text-[1.35rem] mb-2">Envios a Domicilio</h2>
+                <p>Llevamos tus postres favoritos hasta la puerta de tu hogar o evento especial.</p>
+            </article>
+        </section>
+
+        <!-- Seccion de postres destacados -->
+        <section class="desserts-section px-4 py-12 md:px-24 md:py-20" id="postres">
+            <div class="section-heading max-w-[720px] mx-auto mb-8 text-center">
+                <h2 class="font-vibes font-normal leading-[1.05] text-cafe-latte text-[clamp(2.8rem,6vw,4.7rem)]">Best Sellers</h2>
+                <p>Los postres más favoritos para compartir o disfrutar.</p>
+            </div>
+
+            <div class="dessert-grid grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-6">
+                <article class="dessert-card overflow-hidden bg-white/70 border border-cafe-latte/20 rounded-lg shadow-card">
+                    <img class="aspect-[4/3] object-cover w-full" src="img/budin.webp" alt="Budín con guineo">
+                    <div class="card-content p-5 text-center">
+                        <h3 class="font-lora text-cafe-latte text-[1.35rem] mb-2">Budín con guineo</h3>
+                        <p class="mb-4">Muy suave y dulce para matar tus antojos.</p>
+                        <button class="btn btn-small add-to-cart w-full inline-flex justify-center items-center min-h-[40px] px-5 py-2 rounded-lg font-bold bg-rosa-pastel text-cafe-latte transition hover:shadow-soft hover:-translate-y-0.5" type="button" data-name="Budín con guineo" data-price="1.50">Agregar al carrito</button>
+                    </div>
+                </article>
+
+                <article class="dessert-card overflow-hidden bg-white/70 border border-cafe-latte/20 rounded-lg shadow-card">
+                    <img class="aspect-[4/3] object-cover w-full" src="img/cheesecake-mango.webp" alt="Cheesecake de Mango">
+                    <div class="card-content p-5 text-center">
+                        <h3 class="font-lora text-cafe-latte text-[1.35rem] mb-2">Cheesecake de Mango</h3>
+                        <p class="mb-4">Clásico cheesecake con jalea sabor a mango, diferente pero exquisito.</p>
+                        <button class="btn btn-small add-to-cart w-full inline-flex justify-center items-center min-h-[40px] px-5 py-2 rounded-lg font-bold bg-rosa-pastel text-cafe-latte transition hover:shadow-soft hover:-translate-y-0.5" type="button" data-name="Cheesecake de Mango" data-price="2.00">Agregar al carrito</button>
+                    </div>
+                </article>
+
+                <article class="dessert-card overflow-hidden bg-white/70 border border-cafe-latte/20 rounded-lg shadow-card">
+                    <img class="aspect-[4/3] object-cover w-full" src="img/galleta-chocolate.jpg" alt="Chocockies">
+                    <div class="card-content p-5 text-center">
+                        <h3 class="font-lora text-cafe-latte text-[1.35rem] mb-2">Chocockies</h3>
+                        <p class="mb-4">Galleta con chispas de chocolate, crunchy y de tamaño extragrande.</p>
+                        <button class="btn btn-small add-to-cart w-full inline-flex justify-center items-center min-h-[40px] px-5 py-2 rounded-lg font-bold bg-rosa-pastel text-cafe-latte transition hover:shadow-soft hover:-translate-y-0.5" type="button" data-name="Chocockies" data-price="1.25">Agregar al carrito</button>
+                    </div>
+                </article>
+            </div>
+        </section>
+    </main>
+
+    <!-- Pie de pagina con marca, enlaces, redes sociales y metodos de pago -->
+    <footer class="site-footer grid grid-cols-1 md:grid-cols-[1fr_auto_1fr] items-center gap-6 bg-durazno-suave border-t border-cafe-latte/20 text-cafe-oscuro px-4 py-6 md:px-16 text-center md:text-left">
+        <div class="footer-brand justify-self-center md:justify-self-start">
+            <a class="footer-logo inline-block font-vibes text-[clamp(2rem,4vw,3rem)] leading-none" href="index.html">Dolce Luchie</a>
+            <p class="font-lora text-[0.95rem] mt-1">La magia del sabor de hogar</p>
+            <div class="social-links flex items-center gap-3 mt-3 justify-center md:justify-start" aria-label="Redes sociales">
+                <a class="inline-flex items-center justify-center w-5 h-5 rounded-full bg-cafe-latte text-durazno-suave text-[0.7rem] font-bold" href="#" aria-label="Facebook">f</a>
+                <a class="inline-flex items-center justify-center w-5 h-5 rounded-full bg-cafe-latte text-durazno-suave text-[0.7rem] font-bold" href="#" aria-label="Instagram">◎</a>
+            </div>
+        </div>
+
+        <nav class="footer-nav grid gap-1.5 min-w-[180px] justify-self-center" aria-label="Menu del pie de pagina">
+            <a class="text-[0.9rem] font-semibold hover:text-cafe-latte hover:underline" href="conocenos.html">Conócenos</a>
+            <a class="text-[0.9rem] font-semibold hover:text-cafe-latte hover:underline" href="promociones.html">Promociones</a>
+            <a class="text-[0.9rem] font-semibold hover:text-cafe-latte hover:underline" href="catalogo.html">Catálogo</a>
+            <a class="text-[0.9rem] font-semibold hover:text-cafe-latte hover:underline" href="testimonios.html">Testimonios</a>
+        </nav>
+
+        <div class="footer-payments justify-self-center md:justify-self-end text-left">
+            <div class="payment-icons flex items-center gap-3 mb-4 justify-center md:justify-start font-extrabold text-[0.9rem]">
+                <span class="text-[#0057B8]">VISA</span>
+                <span class="text-[#EB001B] text-2xl">●</span>
+                <span class="text-[#F79E1B] text-xl">●</span>
+                <span class="text-[#F79E1B] text-xl">₿</span>
+            </div>
+            <small class="block text-[0.72rem]">Todos los derechos reservados ©</small>
+        </div>
+    </footer>
+    <script src="js/index.js"></script>
+</body>
+</html>
